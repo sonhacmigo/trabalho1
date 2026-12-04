@@ -1,0 +1,289 @@
+# La'Receita — Documentação do Projeto Integrador
+
+**Data:** 2 de dezembro de 2026  
+**Desenvolvedor:** Iago  
+**Projeto:** La'Receita
+
+## 1. Apresentação
+
+O La'Receita é um aplicativo web que monta o cardápio da semana e gera automaticamente uma lista de compras. O usuário escolhe os pratos que deseja preparar, organiza as refeições durante os dias da semana e recebe as receitas acompanhadas de todos os ingredientes necessários, com os itens repetidos já somados.
+
+O objetivo deste projeto é construir um produto digital funcional, aplicando conhecimentos adquiridos em HTML, CSS, JavaScript e manipulação do DOM. Inicialmente, será desenvolvido como uma aplicação web. Posteriormente, será adaptado para dispositivos móveis e transformado em PWA (Progressive Web App), permitindo sua instalação e utilização mesmo sem conexão com a internet.
+
+**Nome:** La'Receita  
+**Slogan:** "Escolha, cozinhe e compre só o que precisa."
+
+## 2. Problema e público-alvo
+
+### Problema identificado
+
+Muitas pessoas encontram dificuldades para decidir o que cozinhar durante a semana. A falta de planejamento pode resultar em compras desnecessárias, desperdício de alimentos, esquecimento de ingredientes e gastos adicionais com idas frequentes ao mercado.
+
+### Público-alvo
+
+O aplicativo é destinado principalmente a pessoas que cozinham em casa e possuem uma rotina corrida, como:
+
+- Estudantes;
+- Pessoas que moram sozinhas;
+- Famílias que precisam organizar as refeições e as compras da semana.
+
+## 3. Como o aplicativo ajuda e por que utilizá-lo
+
+O La'Receita busca reduzir o trabalho de planejamento das refeições e da organização das compras. O usuário consegue preparar seu cardápio e obter uma lista de compras sem precisar calcular manualmente todos os ingredientes.
+
+Entre os principais benefícios estão:
+
+- **Economia de tempo:** o cardápio e a lista de compras ficam prontos em poucos cliques.
+- **Redução do desperdício:** o usuário compra os ingredientes de acordo com as receitas selecionadas.
+- **Organização das compras:** os ingredientes repetidos são reunidos e suas quantidades somadas.
+- **Praticidade:** a lista fica salva no aparelho e pode ser consultada durante as compras, mesmo sem internet.
+
+## 4. Funcionalidades e interação
+
+O La'Receita contará com sete funcionalidades principais:
+
+1. **Escolher pratos:** exibe receitas com busca e filtros por categoria, como café da manhã, almoço, jantar e vegetariano.
+2. **Montar o cardápio semanal:** permite distribuir os pratos entre os dias da semana, de segunda a domingo, com opções para trocar ou remover refeições.
+3. **Visualizar receitas:** apresenta os ingredientes e o modo de preparo de cada prato selecionado.
+4. **Gerar lista de compras:** reúne os ingredientes de todas as receitas escolhidas, soma os itens repetidos e permite marcar os produtos já comprados.
+5. **Cadastrar receitas próprias:** disponibiliza um formulário para adicionar receitas personalizadas.
+6. **Ajustar as porções:** permite informar o número de pessoas que irão consumir a refeição, recalculando automaticamente as quantidades dos ingredientes.
+7. **Salvar os dados no aparelho:** utiliza o `localStorage` para armazenar receitas cadastradas, cardápio e informações da lista de compras.
+
+### Como o usuário interage
+
+A navegação acontece por meio de botões, campos de pesquisa, filtros e formulários. O usuário seleciona as receitas, adiciona cada prato a um dia da semana, ajusta as porções e gera sua lista de compras.
+
+Na lista, é possível marcar os ingredientes conforme forem adquiridos. Também haverá opções para copiar o conteúdo ou compartilhá-lo pelo WhatsApp.
+
+### Validação e mensagens
+
+O sistema deverá impedir o cadastro de receitas com informações incompletas ou duplicadas.
+
+Exemplos de mensagens:
+
+- **Sucesso:** "Receita adicionada ao cardápio!"
+- **Erro:** "Preencha o nome da receita."
+- **Orientação:** "Escolha ao menos um prato para gerar a lista."
+- **Confirmação:** "Lista de compras gerada com sucesso!"
+
+## 5. Identidade visual
+
+A identidade visual do La'Receita foi desenvolvida a partir de uma logo que apresenta um chapéu de chef laranja, acompanhado de um bigode creme, sobre um fundo azul-marinho em degradê. O nome aparece abaixo do símbolo em uma fonte serifada na cor laranja.
+
+A proposta é transmitir uma identidade gastronômica, acolhedora e facilmente reconhecível.
+
+### 5.1 Paleta de cores
+
+| Aplicação | Cor | Código |
+|---|---|---|
+| Fundo principal e cabeçalho | Azul-marinho | `#0A1070` |
+| Fundo escuro, bordas e rodapé | Azul bem escuro | `#050550` |
+| Botões, títulos e destaques | Laranja | `#E08000` |
+| Cartões e detalhes | Creme | `#FBD29C` |
+
+### 5.2 Organização dos elementos
+
+O cabeçalho e a tela inicial utilizarão o degradê azul presente na identidade da marca. Os cartões de receitas terão fundo creme e textos em azul escuro, proporcionando contraste e facilitando a leitura.
+
+Os botões principais serão laranjas, com textos em azul-marinho. Ícones e ilustrações relacionados à culinária serão utilizados para complementar a interface.
+
+### 5.3 Tipografia
+
+Serão utilizadas duas famílias tipográficas:
+
+- **Títulos:** uma fonte serifada, como Merriweather ou Lora, para combinar com a identidade da logo.
+- **Textos e informações:** uma fonte sem serifa, como Poppins ou Inter, priorizando a legibilidade.
+
+## 6. Telas e fluxo de utilização
+
+O aplicativo será organizado em cinco telas principais.
+
+| Tela | Campos e botões | Função |
+|---|---|---|
+| Início | Botão "Montar meu cardápio" | Apresenta o aplicativo e inicia o planejamento. |
+| Escolher receitas | Busca, filtros, cartões de receitas, botão "Adicionar" e "Nova receita" | Permite pesquisar e selecionar os pratos. |
+| Nova receita | Nome, categoria, ingredientes, quantidades, unidades e modo de preparo | Cadastra receitas personalizadas com validação. |
+| Cardápio da semana | Dias da semana, número de porções, botões "Remover" e "Gerar lista" | Organiza as refeições e ajusta as quantidades. |
+| Lista de compras | Caixas de seleção, botões "Copiar lista" e "Enviar pelo WhatsApp" | Exibe os ingredientes somados e permite acompanhar as compras. |
+
+### 6.1 Fluxo de utilização
+
+O funcionamento seguirá uma sequência simples:
+
+1. O usuário acessa a tela inicial.
+2. Clica em "Montar meu cardápio".
+3. Escolhe as receitas desejadas.
+4. Distribui os pratos entre os dias da semana.
+5. Define o número de porções.
+6. O aplicativo calcula as quantidades necessárias.
+7. O usuário gera a lista de compras.
+8. Consulta os ingredientes e marca os produtos adquiridos.
+
+O cadastro de receitas próprias será opcional e poderá ser acessado durante a escolha dos pratos. Após salvar uma nova receita, o usuário retornará à tela de seleção.
+
+## 7. Estrutura e organização do sistema
+
+O projeto será organizado de maneira modular, separando os arquivos responsáveis pela estrutura, aparência e funcionamento da aplicação.
+
+A estrutura inicial será:
+
+```text
+LaReceita/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── app.js
+│   ├── receitas.js
+│   ├── cardapio.js
+│   └── listaCompras.js
+│
+├── assets/
+│   ├── img/
+│   ├── icons/
+│   └── fonts/
+│
+├── manifest.json
+├── service-worker.js
+│
+└── README.md
+```
+
+### Responsabilidade dos arquivos
+
+- **index.html:** estrutura principal e elementos da aplicação.
+- **style.css:** cores, fontes, posicionamento e responsividade.
+- **app.js:** controle geral da aplicação e navegação entre telas.
+- **receitas.js:** cadastro, pesquisa e gerenciamento das receitas.
+- **cardapio.js:** organização das refeições por dia e controle das porções.
+- **listaCompras.js:** cálculo, agrupamento e marcação dos ingredientes.
+- **assets:** armazenamento de imagens, ícones e fontes.
+- **manifest.json:** configurações de instalação do PWA.
+- **service-worker.js:** gerenciamento do cache e funcionamento offline.
+- **README.md:** informações sobre o projeto e instruções de utilização.
+
+Essa organização facilitará a manutenção, a identificação de erros e a implementação de novas funcionalidades.
+
+## 8. Tecnologias utilizadas
+
+O desenvolvimento será realizado com tecnologias fundamentais para aplicações web.
+
+| Tecnologia | Aplicação no projeto |
+|---|---|
+| HTML5 | Estrutura das telas, formulários, botões e listas. |
+| CSS3 | Identidade visual, organização dos elementos e responsividade. |
+| JavaScript | Lógica do sistema, cálculos, validações e eventos. |
+| DOM | Atualização dinâmica das informações exibidas na página. |
+| localStorage | Armazenamento local de receitas, cardápio e lista de compras. |
+| PWA | Possibilidade de instalação e utilização offline. |
+
+### 8.1 Funcionamento da lista de compras
+
+Um dos principais recursos do La'Receita será a geração automática da lista de compras.
+
+Quando o usuário selecionar diferentes receitas, o JavaScript percorrerá os ingredientes de cada prato e identificará aqueles que possuem o mesmo nome e unidade de medida.
+
+As quantidades compatíveis serão somadas, evitando que o mesmo produto apareça repetidamente na lista.
+
+Por exemplo:
+
+| Ingrediente | Receita 1 | Receita 2 | Total |
+|---|---:|---:|---:|
+| Arroz | 200 g | 300 g | 500 g |
+| Leite | 500 ml | 200 ml | 700 ml |
+| Ovos | 2 unidades | 3 unidades | 5 unidades |
+
+O sistema deverá considerar as unidades de medida para evitar somas incorretas, como misturar gramas com quilogramas ou mililitros com litros sem conversão.
+
+## 9. Armazenamento de dados
+
+O armazenamento inicial será realizado por meio do `localStorage`, recurso do navegador que permite guardar informações localmente.
+
+Serão armazenados:
+
+- Receitas cadastradas pelo usuário;
+- Cardápio organizado por dia da semana;
+- Quantidade de porções selecionadas;
+- Lista de compras gerada;
+- Itens já marcados como comprados.
+
+Os dados serão convertidos para o formato JSON antes de serem armazenados e recuperados quando o usuário acessar novamente a aplicação.
+
+Essa solução permite que as informações permaneçam disponíveis no mesmo navegador e aparelho, mesmo após fechar a página.
+
+## 10. Testes e validação
+
+Durante o desenvolvimento, serão realizados testes para verificar se as funcionalidades estão funcionando corretamente.
+
+Os principais pontos de verificação serão:
+
+| Teste | Resultado esperado |
+|---|---|
+| Pesquisa de receitas | Exibir receitas correspondentes ao termo pesquisado. |
+| Filtro por categoria | Mostrar somente receitas da categoria selecionada. |
+| Cadastro de receita | Salvar receitas com informações válidas. |
+| Validação de formulário | Impedir o cadastro de informações obrigatórias vazias. |
+| Seleção de pratos | Adicionar corretamente as receitas ao cardápio. |
+| Remoção de pratos | Retirar a receita selecionada do dia correspondente. |
+| Ajuste de porções | Recalcular corretamente as quantidades. |
+| Geração da lista | Somar ingredientes repetidos com unidades compatíveis. |
+| Marcação de compras | Atualizar o estado dos produtos adquiridos. |
+| Armazenamento local | Manter os dados após fechar e reabrir o navegador. |
+| Responsividade | Adaptar a interface a diferentes tamanhos de tela. |
+| Funcionamento offline | Permitir o acesso aos recursos armazenados em cache. |
+
+Os testes serão realizados durante cada etapa do desenvolvimento, permitindo identificar e corrigir problemas antes da entrega final.
+
+## 11. Próximas etapas do projeto
+
+Após a implementação das funcionalidades principais, serão realizadas melhorias para tornar o aplicativo mais completo.
+
+### 11.1 Responsividade
+
+Adaptar a interface para computadores, tablets e celulares, garantindo uma navegação confortável em diferentes tamanhos de tela.
+
+### 11.2 Transformação em PWA
+
+Implementar os recursos necessários para transformar o aplicativo em um Progressive Web App, incluindo:
+
+- Criação do arquivo `manifest.json`;
+- Implementação do service worker;
+- Configuração dos ícones nos tamanhos 192×192 e 512×512 pixels;
+- Possibilidade de instalação no dispositivo;
+- Armazenamento em cache dos arquivos necessários para utilização offline.
+
+### 11.3 Testes e melhorias
+
+Realizar testes de funcionamento, corrigir erros, verificar a navegação e melhorar a experiência do usuário.
+
+## 12. Melhorias futuras
+
+Após a conclusão da primeira versão, o La'Receita poderá receber novas funcionalidades para ampliar suas possibilidades.
+
+Entre as melhorias planejadas estão:
+
+- **Fotos nas receitas:** permitir visualizar imagens dos pratos.
+- **Filtros alimentares:** adicionar opções para receitas sem lactose, sem glúten e outras restrições.
+- **Conversão de unidades:** realizar conversões automáticas, como gramas para quilogramas e mililitros para litros.
+- **Estimativa de custos:** calcular uma estimativa do valor total da lista de compras.
+- **Conta de usuário:** permitir acessar os mesmos dados em diferentes dispositivos.
+- **Compartilhamento familiar:** possibilitar que outras pessoas visualizem e participem da organização do cardápio.
+- **Modo escuro:** oferecer uma alternativa de aparência para a interface.
+
+## 13. Considerações finais
+
+O La'Receita tem como proposta desenvolver uma solução digital para um problema presente na rotina de muitas pessoas: a falta de planejamento das refeições e das compras de supermercado.
+
+Por meio da integração entre HTML, CSS e JavaScript, o projeto busca demonstrar na prática os conhecimentos adquiridos durante o curso técnico em Análise e Desenvolvimento de Sistemas, principalmente na construção de interfaces, manipulação do DOM, lógica de programação e armazenamento de informações.
+
+Além de atender às necessidades identificadas, o desenvolvimento permitirá aprimorar habilidades de organização, resolução de problemas, programação e desenvolvimento de aplicações web.
+
+A primeira versão terá como prioridade oferecer uma experiência simples e funcional, permitindo selecionar receitas, organizar refeições e gerar listas de compras automaticamente.
+
+Futuramente, com a implementação de recursos como responsividade, PWA e sincronização entre dispositivos, o La'Receita poderá evoluir para uma ferramenta ainda mais completa e acessível.
+
+**La'Receita — Escolha, cozinhe e compre só o que precisa.**

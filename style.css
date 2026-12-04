@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+body {
+  background-color: #550909;
+}
+.topo {
+  background: #550909dd;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  align-items: center;
+flex-direction: column;
+}
+.topo1{
+    align-items: center;
+}
+
+.topo-logo {
+  width: 60px;
+  height: 60px;
+  position: relative;
+}
+.topo-nome {
+  color: #fbd29c;
+  font-family: "Pinyon Script", cursive;
+  font-size: 40px;
+  font-weight: 400;
+margin-top: -0.3px;
+}
+.topo-nome span {
+  color: #e08000; /* "Receita" em laranja */
+}
+#bpqs {
+  width: 300px;
+  height: 70px;
+}
+.busca {
+  border-radius: 100px;
+  border: #550909;
+  margin-left: 30px;
+  height: 25px;
+  width: 220px;
+  background-color: #fbd29c;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  position: relative;
+
+}
+.busca::placeholder {
+  color: #e08000;
+}
