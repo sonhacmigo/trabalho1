@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La'Receita</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="style.js" defer></script>
+</head>
+
+<body>
+  <header class="topo">
+    <img src="logo.png" alt="Logo do La'Receita" class="topo-logo">
+    <h1 class="topo-nome">La'<span>Receita</span></h1>
+    <p id="top">Diga o queres e receberás oque não desejas ("La'Receita" c:1, v:15 )</p>
+  </header>
+
+  <main class="principal">
+    <form id="filtros" class="painel">
+      <fieldset>
+        <legend>Refeição</legend>
+        <select id="refeicao">
+          <option value="">Todas</option>
+          <option value="cafe">Café da Manhã</option>
+          <option value="principal">Almoço / Jantar</option>
+          <option value="lanche">Lanche</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Restrições</legend>
+        <div id="restricoes" class="opcoes"></div>
+      </fieldset>
+
+      <div id="ingredientes"></div>
+
+      <button id="limpador" type="reset" class="botao">Limpar filtros</button>
+    </form>
+
+    <section>
+      <p id="contador"></p>
+      <div id="receitas" class="grade"></div>
+    </section>
+  </main>
+
+  <dialog id="detalhes">
+    <h2 id="d-nome"></h2>
+    <h3>Ingredientes</h3>
+    <ul id="d-ingredientes"></ul>
+    <h3>Modo de preparo</h3>
+    <p id="d-preparo"></p>
+    <form method="dialog"><button id="ponto" class="botao">Fechar</button></form>
+  </dialog>
+
+  <footer>
+    Sugestões de exemplo. Em caso de alergia ou restrição médica, confira os rótulos e procure um nutricionista.
+  </footer>
+</body>
+
+</html>
